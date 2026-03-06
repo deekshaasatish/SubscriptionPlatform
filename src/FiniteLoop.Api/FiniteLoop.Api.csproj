@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <RootNamespace>FiniteLoop.Api</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\FiniteLoop.Core\FiniteLoop.Core.csproj" />
+    <ProjectReference Include="..\FiniteLoop.Services\FiniteLoop.Services.csproj" />
+  </ItemGroup>
+</Project>

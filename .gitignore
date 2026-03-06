@@ -1,0 +1,16 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.csproj.user
+
+# Frontend
+node_modules/
+dist/
+
+# IDE / OS
+.idea/
+.DS_Store
+*.log
